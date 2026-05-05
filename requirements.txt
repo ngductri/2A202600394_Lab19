@@ -1,0 +1,12 @@
+networkx
+matplotlib
+google-generativeai
+langchain-google-genai
+ragas
+pandas
+python-dotenv
+langchain-community
+numpy
+sentence-transformers
+pyvis
+ollama
